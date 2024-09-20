@@ -1,0 +1,1 @@
+# [Documentation for Granular Gamerules is available at https://docs.jackf.red/granular-gamerules](https://docs.jackf.red/granular-gamerules)
